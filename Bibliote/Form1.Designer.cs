@@ -32,103 +32,97 @@ namespace Bibliote
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
-            // dataGridView1
-            // 
-            this.dataGridView1.Location = new System.Drawing.Point(20, 200);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(760, 240);
-            this.dataGridView1.TabIndex = 100;
-            // 
-            // lblTitulo
-            // 
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Location = new System.Drawing.Point(20, 20);
-            this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(36, 13);
-            this.lblTitulo.Text = "Título";
-            // 
-            // txtTitulo
-            // 
-            this.txtTitulo.Location = new System.Drawing.Point(110, 17);
-            this.txtTitulo.Name = "txtTitulo";
-            this.txtTitulo.Size = new System.Drawing.Size(240, 20);
-            // 
-            // lblAutor
-            // 
-            this.lblAutor.AutoSize = true;
-            this.lblAutor.Location = new System.Drawing.Point(20, 50);
-            this.lblAutor.Name = "lblAutor";
-            this.lblAutor.Size = new System.Drawing.Size(35, 13);
-            this.lblAutor.Text = "Autor";
-            // 
-            // txtAutor
-            // 
-            this.txtAutor.Location = new System.Drawing.Point(110, 47);
-            this.txtAutor.Name = "txtAutor";
-            this.txtAutor.Size = new System.Drawing.Size(240, 20);
-            // 
-            // lblGenero
-            // 
-            this.lblGenero.AutoSize = true;
-            this.lblGenero.Location = new System.Drawing.Point(20, 80);
-            this.lblGenero.Name = "lblGenero";
-            this.lblGenero.Size = new System.Drawing.Size(42, 13);
-            this.lblGenero.Text = "Género";
-            // 
-            // txtGenero
-            // 
-            this.txtGenero.Location = new System.Drawing.Point(110, 77);
-            this.txtGenero.Name = "txtGenero";
-            this.txtGenero.Size = new System.Drawing.Size(240, 20);
-            // 
-            // lblAnio
-            // 
-            this.lblAnio.AutoSize = true;
-            this.lblAnio.Location = new System.Drawing.Point(20, 110);
-            this.lblAnio.Name = "lblAnio";
-            this.lblAnio.Size = new System.Drawing.Size(26, 13);
-            this.lblAnio.Text = "Año";
-            // 
-            // txtAnio
-            // 
-            this.txtAnio.Location = new System.Drawing.Point(110, 107);
-            this.txtAnio.Name = "txtAnio";
-            this.txtAnio.Size = new System.Drawing.Size(240, 20);
-            // 
-            // btnAgregar
-            // 
-            this.btnAgregar.Location = new System.Drawing.Point(400, 15);
-            this.btnAgregar.Name = "btnAgregar";
-            this.btnAgregar.Size = new System.Drawing.Size(110, 30);
-            this.btnAgregar.TabIndex = 1;
-            this.btnAgregar.Text = "Agregar";
-            this.btnAgregar.UseVisualStyleBackColor = true;
-            this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
-            // 
-            // btnEditar
-            // 
-            this.btnEditar.Location = new System.Drawing.Point(400, 55);
-            this.btnEditar.Name = "btnEditar";
-            this.btnEditar.Size = new System.Drawing.Size(110, 30);
-            this.btnEditar.Text = "Editar";
-            this.btnEditar.UseVisualStyleBackColor = true;
-            this.btnEditar.Click += new System.EventHandler(this.btnEditar_Click);
-            // 
-            // btnEliminar
-            // 
-            this.btnEliminar.Location = new System.Drawing.Point(400, 95);
-            this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Size = new System.Drawing.Size(110, 30);
-            this.btnEliminar.Text = "Eliminar";
-            this.btnEliminar.UseVisualStyleBackColor = true;
-            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 460);
-            this.Controls.Add(this.dataGridView1);
+            this.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.ClientSize = new System.Drawing.Size(850, 500);
+            this.Name = "Form1";
+            this.Text = "📚 Gestión de Biblioteca";
+            // 
+            // Labels
+            // 
+            var fontLabel = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblTitulo.AutoSize = true;
+            this.lblTitulo.Location = new System.Drawing.Point(20, 25);
+            this.lblTitulo.Font = fontLabel;
+            this.lblTitulo.Text = "Título";
+
+            this.lblAutor.AutoSize = true;
+            this.lblAutor.Location = new System.Drawing.Point(20, 65);
+            this.lblAutor.Font = fontLabel;
+            this.lblAutor.Text = "Autor";
+
+            this.lblGenero.AutoSize = true;
+            this.lblGenero.Location = new System.Drawing.Point(20, 105);
+            this.lblGenero.Font = fontLabel;
+            this.lblGenero.Text = "Género";
+
+            this.lblAnio.AutoSize = true;
+            this.lblAnio.Location = new System.Drawing.Point(20, 145);
+            this.lblAnio.Font = fontLabel;
+            this.lblAnio.Text = "Año";
+            // 
+            // TextBoxes
+            // 
+            var fontBox = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtTitulo.Location = new System.Drawing.Point(100, 20);
+            this.txtTitulo.Size = new System.Drawing.Size(250, 25);
+            this.txtTitulo.Font = fontBox;
+
+            this.txtAutor.Location = new System.Drawing.Point(100, 60);
+            this.txtAutor.Size = new System.Drawing.Size(250, 25);
+            this.txtAutor.Font = fontBox;
+
+            this.txtGenero.Location = new System.Drawing.Point(100, 100);
+            this.txtGenero.Size = new System.Drawing.Size(250, 25);
+            this.txtGenero.Font = fontBox;
+
+            this.txtAnio.Location = new System.Drawing.Point(100, 140);
+            this.txtAnio.Size = new System.Drawing.Size(250, 25);
+            this.txtAnio.Font = fontBox;
+            // 
+            // Botones
+            // 
+            var fontBtn = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            var btnColor = System.Drawing.Color.LightSteelBlue;
+
+            this.btnAgregar.Text = "➕ Agregar";
+            this.btnAgregar.Location = new System.Drawing.Point(400, 20);
+            this.btnAgregar.Size = new System.Drawing.Size(120, 35);
+            this.btnAgregar.Font = fontBtn;
+            this.btnAgregar.BackColor = btnColor;
+            this.btnAgregar.FlatStyle = FlatStyle.Flat;
+            this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
+
+            this.btnEditar.Text = "✏️ Editar";
+            this.btnEditar.Location = new System.Drawing.Point(400, 65);
+            this.btnEditar.Size = new System.Drawing.Size(120, 35);
+            this.btnEditar.Font = fontBtn;
+            this.btnEditar.BackColor = btnColor;
+            this.btnEditar.FlatStyle = FlatStyle.Flat;
+            this.btnEditar.Click += new System.EventHandler(this.btnEditar_Click);
+
+            this.btnEliminar.Text = "❌ Eliminar";
+            this.btnEliminar.Location = new System.Drawing.Point(400, 110);
+            this.btnEliminar.Size = new System.Drawing.Size(120, 35);
+            this.btnEliminar.Font = fontBtn;
+            this.btnEliminar.BackColor = btnColor;
+            this.btnEliminar.FlatStyle = FlatStyle.Flat;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
+            // 
+            // DataGridView
+            // 
+            this.dataGridView1.Location = new System.Drawing.Point(20, 200);
+            this.dataGridView1.Size = new System.Drawing.Size(800, 250);
+            this.dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            this.dataGridView1.AlternatingRowsDefaultCellStyle.BackColor = System.Drawing.Color.AliceBlue;
+            this.dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            this.dataGridView1.ReadOnly = true;
+            // 
+            // Add Controls
+            // 
             this.Controls.Add(this.lblTitulo);
             this.Controls.Add(this.txtTitulo);
             this.Controls.Add(this.lblAutor);
@@ -140,12 +134,12 @@ namespace Bibliote
             this.Controls.Add(this.btnAgregar);
             this.Controls.Add(this.btnEditar);
             this.Controls.Add(this.btnEliminar);
-            this.Name = "Form1";
-            this.Text = "Gestión de Biblioteca";
+            this.Controls.Add(this.dataGridView1);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
         }
+
 
         #endregion
 
